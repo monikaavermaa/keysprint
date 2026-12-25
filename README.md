@@ -55,7 +55,7 @@ You need PHP 7.4 or newer and MySQL or MariaDB. XAMPP, WAMP and Laragon all work
 
    ```bash
    cd C:\xampp\htdocs
-   git clone https://github.com/mohitvaish1931/keysprint.git keysprint
+   git clone https://github.com/monikaavermaa/keysprint.git keysprint
    ```
 
 2. Start Apache and MySQL from the XAMPP control panel.
@@ -130,4 +130,4 @@ keysprint/
 
 PHP, MySQL, vanilla JavaScript, Bootstrap 5 and Chart.js.
 
-Made by Mohit Lalwani. If you find a bug or have an idea, open an issue.
+Made by Monika verma. If you find a bug or have an idea, open an issue.
